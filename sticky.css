@@ -1,0 +1,14 @@
+.container{
+    height: 100vh;
+    background-color: yellowgreen;
+}
+.topbar{
+    background-color: aqua;
+    height: 100px;
+}
+.stickbox{
+    background-color: bisque;
+    height: 200px;
+    position: sticky;
+    top:0;
+}
